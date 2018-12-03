@@ -9,9 +9,6 @@ But with the neural networks we have now, this is no longer the best use of our 
 Charles has a working neural network that can generate responses and a functioning knowledgebase to give him relevant factual information.
 The first, most important thing for Charles is his training. We need to create a large (very large) dataset that will correct the weights and biases in the network so that he can give the best responses.
 
-Another thing we need to work on is his API. There are some specific challenges we have to face with this, such as:
-Wake word detection on a server using a microphone from a wireless device.
-Should the speech recognition happen on a server or on the device?
-How should the text-to-speech engine work?
+We also need to keep creating new devices to interact with Charles over the internet via the Charles API. You can add to these in the `EXPERIMENTAL/devices` directory (or add to the API in `EXPERIMENTAL/api.py`).
 
 All these are important pieces to Charles, and places where you can help!
